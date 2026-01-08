@@ -1,0 +1,9 @@
+resource_group_name = "rg-terraform-lab-dev"
+location            = "East US"
+vnet_name           = "vnet-terraform-lab"
+vnet_cidr           = ["10.0.0.0/16"]
+subnet_name         = "subnet-dev"
+subnet_prefixes     = ["10.0.1.0/24"]
+vm_name             = "vm-dev-01"
+admin_username      = "azureuser"
+public_key_path     = "~/.ssh/id_rsa.pub"
